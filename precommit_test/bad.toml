@@ -1,0 +1,4 @@
+# precommit_test/bad.toml
+# Lỗi: thiếu dấu ] → TOML invalid
+[tool]
+name = "example"
