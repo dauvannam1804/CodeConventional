@@ -47,6 +47,13 @@ Commit using Commitizen:
 cz commit
 ```
 
+## References
+
+* [Pre-commit official site](https://pre-commit.com/)
+* [Automate Python formatting with Ruff and Pre-commit](https://medium.com/@kutayeroglu/automate-python-formatting-with-ruff-and-pre-commit-b6cd904b727e)
+* [Pre-commit new hooks](https://pre-commit.com/#new-hooks)
+
+
 Push changes:
 
 ```bash
