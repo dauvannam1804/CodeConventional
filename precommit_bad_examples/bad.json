@@ -1,0 +1,5 @@
+// precommit_test/bad.json
+// Lỗi: thiếu dấu } → JSON invalid
+{
+    "name": "example",
+    "version": "1.0"

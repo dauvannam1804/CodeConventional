@@ -1,0 +1,5 @@
+# precommit_test/bad.yaml
+# Lỗi: thụt lề sai → YAML invalid
+name: example
+age: 30
+  invalid_indent: true
